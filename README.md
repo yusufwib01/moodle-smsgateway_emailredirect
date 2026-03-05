@@ -4,7 +4,7 @@ A Moodle SMS gateway plugin that redirects SMS messages to email, useful for tes
 
 ## Requirements
 
-- Moodle 5.2 or later
+- Moodle 5.0 or later
 
 ## Installation
 
